@@ -89,11 +89,77 @@ ogrenci adi ="ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
 
 #menu örneği
 
-ana_yemek= "Adana Kebap"
-tatli="sutlac"
-icecek="ayran"
+# ana_yemek= "Adana Kebap"
+# tatli="sutlac"
+# icecek="ayran"
 
-print("Günün MEnüsü")
-print(f"1- Ana Yemek: {ana_yemek}")
-print(f"2- Tatlı: {tatli}")
-print(f"3- İçecek: {icecek}")
+# print("Günün MEnüsü")
+# print(f"1- Ana Yemek: {ana_yemek}")
+# print(f"2- Tatlı: {tatli}")
+# print(f"3- İçecek: {icecek}")
+
+#kullanıcıdan yaş alıp 5 sene sonrasını hesaplama
+# yas2=input("Yaşınızı giriniz")
+# yas2_int=int(yas2)
+# print("5 sene sonraki yaşı: ",yas2_int+5)
+
+
+
+# a=5
+# print(a)
+
+# a= a+5
+
+# print(a)
+
+# a +=5
+
+# print(a)
+
+
+# a -=5
+
+# print(a)
+
+
+# a *=5 
+
+# print(a)
+
+# a /=5
+# print(a)
+
+
+#Aritmatiksel operatörler (-,+,*,%,/)
+
+
+# sayi1=10
+# sayi2=5
+
+# toplam=sayi1+sayi2
+# cikarma= sayi1-sayi2
+# carpma= sayi1*sayi2
+# bolme= sayi1/sayi2
+
+
+# print("Toplam: ",toplam)
+# print("Çıkarma: ",cikarma)
+# print("Çarpma: ",carpma)
+# print("Bölme: ",bolme)
+# print("Mod: ",sayi1%sayi2) #mod alma işlemi sayi1 sayi2 ye bölündüğünde kalan sayıyı verir
+
+matematik= int(input("Bir matematik notu giriniz:"))
+fizik= int(input("Bir fizik notu giriniz: "))
+yazilim= int(input("Bir yazılım notu giriniz: "))
+
+ortalama= (matematik+fizik+yazilim)/3
+print("Ortalama: ",ortalama)
+
+
+#üs alma işlemei
+
+taban=10
+us=2
+
+sonuc= taban**us
+print("Sonuç: ",sonuc)
