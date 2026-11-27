@@ -28,8 +28,8 @@ haftanın konusu değişken ve sabit tanımlama
 
 # sayi= 5 #Bu bir tamsayi (integer) değişken tanımlamasıdır.
 
-# SAYİ=5
-# Sayi=5
+# # SAYİ=5
+# # Sayi=5
 
 # sayi1= -5.0 #float (ondalıklı sayi) değişken tanımlamasıdır.
 
@@ -41,7 +41,7 @@ haftanın konusu değişken ve sabit tanımlama
 #değişkenler büyük küçük harf duyarlıdır.
 #proogramlama dilindee kullanılan özel karakterler değişken ismlerndirmesinde kullanılamaz.
 #değişkenin başına ve ortasına boşluk ifadesi konulamaz.
-#ogrenci adi= "ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
+#ogrenci adi= "ali" şeklinde birb  ifade hatalı değişken isimlendirmesidir.
 
 # metin= "Bu bir metin değişkenidir 1"
 
@@ -140,8 +140,92 @@ haftanın konusu değişken ve sabit tanımlama
 
 #üs alma işlemi için ** operatörü kullanılır
 
-taban=10
-us=4
+# taban=10
+# us=4
 
-sonuc= taban ** us
-print("Sonuç: ",sonuc)
+# sonuc= taban ** us
+# print("Sonuç: ",sonuc)
+
+
+#negatif ve pozitif sayı işlemleri
+
+# sayi=10
+
+# negatif= -sayi
+# pozitif=sayi
+
+# print("negatif sayı: ",negatif)
+# print("Pozitif sayı: ",pozitif)
+
+
+# a=10
+# b=5
+# c=3
+
+# sonuc=(a+b)*c-b**2
+# print("sonuc: ",sonuc)
+
+
+#ARİTMATİKSEL OPERATÖRLER
+
+
+# sayi1=int(input("Birinci Sayıyı giriniz:"))
+# sayi2=int(input("İkinci sayıyı giriniz:"))
+
+# toplam=sayi1+sayi2
+# fark=sayi1-sayi2
+# carpim=sayi1*sayi2
+# bolum=sayi1/sayi2
+# mod=sayi1%sayi2
+
+# print("Toplam: ", toplam)
+# print("Fark: ",fark)
+# print("Çarpım: ",carpim)
+# print("Bölüm: ",bolum)
+# print("mod: ",mod) # mod alma işlemi sayi1 in sayi2 ye bölündüğünde kalan değerini verir
+
+
+#KARŞILAŞTIRMA OPERATÖRLERİ 
+
+#==  # eşit mi
+#!=  # eşit değil mi
+#>   # büyük mü
+#<   # küçük mü
+#>=  # büyük eşit mi
+#<=  # küçük eşit mi
+
+
+# not1=70
+
+# print(not1>=50) #true (50dennbüyükoldugu için true döner)
+
+# print(not1==100)#false (100 e eşit olmadığı için false döner)
+
+# print(not1<40)#false (40 dan küçük olmadığı için false döner)
+
+
+fiyat=200
+
+indirim= 150
+
+
+print(fiyat>indirim) #true ( fiyat indşiirmden büyük olduguğu için true döner)
+print(fiyat<=indirim) #false (fiyat indirimden küçük eşit olmadığı için false döner)
+print(fiyat!=indirim) #true (fiyat indirimden eşit olmadığı için true döner)
+
+
+#mantıksal operatörler (and, or, not)
+
+#and operatörü: iki koşulun da doğru olması durumunda true döner. Aksi takdirde false döner.
+
+#or operatörü: iki koşuldan birinin doğru olması durumunda true döner. Aksi takdirde false döner.
+
+#not operatörü: koşulun tersini döner. True ise false, false ise true döner.
+
+not1=55
+
+katilim= True
+
+print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
+print(not1<50 and katilim) #False (not1 50 den küçük olduğu için false döner)
+print(not katilimç) #False (katılım True olduğu için false döner)

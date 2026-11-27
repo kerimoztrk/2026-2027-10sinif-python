@@ -148,18 +148,89 @@ ogrenci adi ="ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
 # print("Bölme: ",bolme)
 # print("Mod: ",sayi1%sayi2) #mod alma işlemi sayi1 sayi2 ye bölündüğünde kalan sayıyı verir
 
-matematik= int(input("Bir matematik notu giriniz:"))
-fizik= int(input("Bir fizik notu giriniz: "))
-yazilim= int(input("Bir yazılım notu giriniz: "))
+# matematik= int(input("Bir matematik notu giriniz:"))
+# fizik= int(input("Bir fizik notu giriniz: "))
+# yazilim= int(input("Bir yazılım notu giriniz: "))
 
-ortalama= (matematik+fizik+yazilim)/3
-print("Ortalama: ",ortalama)
+# ortalama= (matematik+fizik+yazilim)/3
+# print("Ortalama: ",ortalama)
 
 
 #üs alma işlemei
 
-taban=10
-us=2
+# taban=10
+# us=2
 
-sonuc= taban**us
-print("Sonuç: ",sonuc)
+# sonuc= taban**us
+# print("Sonuç: ",sonuc)
+
+#negatif ve poozitif sayi işlemleri
+
+# sayi=10
+
+# negatif=-sayi
+
+# pozitif=sayi
+
+# print("Negatif değer:",negatif)
+# print("Pozitif değer:",pozitif)
+
+
+# a=10
+# b=5
+# c=3
+
+# sonuc= (a+b)*c-b**2/c
+# print("sonuc:",sonuc)
+
+
+
+# sayi1=int(input("Birinci Sayiyi giriniz:"))
+# sayi2=int(input("İkinci Sayiyi giriniz:"))
+
+# toplam=sayi1+sayi2
+# fark= sayi1-sayi2
+# carpim=sayi1*sayi2
+# bolum=sayi1/sayi2
+# mod=sayi1%sayi2
+
+# print("Toplam:",toplam)
+# print("Fark:",fark)
+# print("Çarpım:",carpim)
+# print("Bolüm:",bolum)
+# print("Mod:",mod)
+
+#karşılaştırma operatörleri (==,!=,>,<,>=,<=)
+
+#==  # eşit mi
+#!=  # eşit değil mi
+#>   # büyük mü
+#<   # küçük mü
+#>=  # büyük eşit mi
+#<=  # küçük eşit mi
+
+
+# not1=70
+# print(not1>=50) #true (50 den büyükolduğu için true döner)
+# print(not1==100) #false (100 e eşit olmadığı için false döner)
+# print(not1<40) #false (40 dan küçük olmadığı için false döner)
+
+# fiyat=200
+# indirim=150
+
+# print(fiyat>indirim)#true (fiyat indirimden büyük olduğu için true döner)
+# print(fiyat<=indirim)#false (fiyat indirimden küçük eşit olmadığı için false döner)
+# print(fiyat!=indirim)#true (fiyat indirimden eşit olmadığı için true döner
+
+#mantıksal operatörler (and, or, not)
+
+#and  # ve her iki koşul doğru ise true döner
+#or   # veya her iki koşuldan biri doğru ise true döner
+#not  # değil (koşulun tersini döner)
+
+
+not1=55
+katilim= True
+print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
+print(not1<50 and  katilim) #False (not1 50 den küçük olduğu için false döner)
+print(not katilim)#False (katılım True olduğu için false döner)
