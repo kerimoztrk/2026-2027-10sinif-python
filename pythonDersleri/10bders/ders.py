@@ -204,14 +204,14 @@ haftanın konusu değişken ve sabit tanımlama
 # print(not1<40)#false (40 dan küçük olmadığı için false döner)
 
 
-fiyat=200
+# fiyat=200
 
-indirim= 150
+# indirim= 150
 
 
-print(fiyat>indirim) #true ( fiyat indşiirmden büyük olduguğu için true döner)
-print(fiyat<=indirim) #false (fiyat indirimden küçük eşit olmadığı için false döner)
-print(fiyat!=indirim) #true (fiyat indirimden eşit olmadığı için true döner)
+# print(fiyat>indirim) #true ( fiyat indşiirmden büyük olduguğu için true döner)
+# print(fiyat<=indirim) #false (fiyat indirimden küçük eşit olmadığı için false döner)
+# print(fiyat!=indirim) #true (fiyat indirimden eşit olmadığı için true döner)
 
 
 #mantıksal operatörler (and, or, not)
@@ -222,10 +222,72 @@ print(fiyat!=indirim) #true (fiyat indirimden eşit olmadığı için true döne
 
 #not operatörü: koşulun tersini döner. True ise false, false ise true döner.
 
-not1=55
+# not1=55
 
-katilim= True
+# katilim= True
 
-print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
-print(not1<50 and katilim) #False (not1 50 den küçük olduğu için false döner)
-print(not katilimç) #False (katılım True olduğu için false döner)
+# print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
+# print(not1<50 and katilim) #False (not1 50 den küçük olduğu için false döner)
+# print(not katilimç) #False (katılım True olduğu için false döner)
+
+# ucretsizKargo=True
+# indirimYuzde10=False
+
+# print(ucretsizKargo and indirimYuzde10) #False 
+
+# print(ucretsizKargo or indirimYuzde10) #True
+
+
+# yas=20
+
+# print(yas>18 and yas <65) #true
+# print(yas<18 or  yas>65)#false
+# print(not(yas>18))  #false
+
+
+#kimlik operatorleri
+
+#is : iki nesne aynı mı ?
+#is not :iki nesne farklı mı  ?
+
+
+# liste1=[1,2,3]
+
+# liste2=[1,2,3]
+
+# liste3=liste1
+
+# print(liste1 is liste2)
+
+# print(liste1 is liste3)
+
+# print(liste2 is not liste3)
+
+
+# parola2="Merhaba"
+# print(len(parola2)) #len fonksiyonu verinin kaç karakterden oluşugunu verir.
+#parola uzunluguna göre işlem yapan program
+
+# parola=input("Parolanız: ")
+
+# toplamUzunluk= len(parola)
+
+# if toplamUzunluk<6:
+#     print("Parolanızın en az altı karakter içermesi gerekir")
+# else:
+#     print("Hoşgeldeniz")
+
+
+#boya göre yorum  yapana prgram
+
+boy=int(input("Boyunuzu cm olarak giriniz"))
+
+if boy<160:
+    print("Boyunuz minyon")
+elif boy<180:
+    print("Boyunuz normal")
+elif boy<200:
+    print("Boyunuz uzunm")
+else:
+    print("Boyunuz çok uzun")
+

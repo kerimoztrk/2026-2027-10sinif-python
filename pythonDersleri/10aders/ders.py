@@ -229,8 +229,150 @@ ogrenci adi ="ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
 #not  # değil (koşulun tersini döner)
 
 
-not1=55
-katilim= True
-print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
-print(not1<50 and  katilim) #False (not1 50 den küçük olduğu için false döner)
-print(not katilim)#False (katılım True olduğu için false döner)
+# not1=55
+# katilim= True
+# print(not1>=50 and katilim) #True (not1 50 den büyük ve katılım True olduğu için true döner)
+# print(not1<50 and  katilim) #False (not1 50 den küçük olduğu için false döner)
+# print(not katilim)#False (katılım True olduğu için false döner)
+
+# ucretsizKargo=True
+# indirimYuzde10=False
+
+# print(ucretsizKargo and indirimYuzde10) #False 
+
+# print(ucretsizKargo or indirimYuzde10) #True
+
+# print(not ucretsizKargo) #false
+
+
+# yas=20
+
+# print(yas>18 and yas <65) #true
+# print(yas<18 or  yas>65)#false
+# print(not(yas>18))  #false
+
+
+
+#kimlik operatörleri //iki nesnesin aynı olup olmadığını kontrol etme amacı vardır
+
+#is : iki nesne aynı mı 
+#is not : iki nesne farklı mı ?
+
+
+# liste1= [1,2,3]
+# liste2= [1,2,3]
+# liste3=liste1
+
+# print(liste1 is liste2)
+# print(liste1 is liste3)
+# print(liste2 is not liste3)
+
+
+# isim1="Ali"
+# isim2="Ali"
+# isim3="Veli"
+# sayi1=1
+# sayi2=1
+
+# print(isim1 is isim2) #True (Stringler optimize edilmiştir)
+# print(isim1 is isim3) #False(farklı içerik)
+# print(isim1 is not isim3) #True
+# print(sayi1 is sayi2) #True Pythonda aynı küçük sayılar için bellek paylaşımı yapılır.
+
+
+
+# parola uzunluğuna göre işlem yapan program
+
+# parola= input("Parolanız:")
+
+# toplamUzunluk=len(parola)
+
+# if toplamUzunluk<6:
+#     print("Parolanızın een az altı karakter içermesi gerekir")
+# else:
+#     print("Hoşgeldiniz")
+
+
+#boya göre yorum yapan program
+
+# boy=int(input("Boyunuzu cm olarak giriniz: "))
+
+# if boy<160:
+#     print("Boyunuz minyon")
+
+# elif boy<180:
+#     print("Boyunuz normal")
+
+# elif boy<200:
+#     print("Boyunuz Uzun")
+
+# else:
+#     print("boyunuz çok uzun")
+
+
+
+
+# HATA TÜRLERİ (Söz dizimi hatası, çalışma zamanı hatası, mantıksal hata,istisna (exception)))
+
+
+#söz dizimi hatası (syntax error) : programın yazım kurallarına uymaması durumunda oluşur. Örneğin, parantezlerin eksik olması, iki nokta üst üste (:) unutulması gibi durumlar söz dizimi hatasıdır.
+
+#print("Merhaba dünya"       bu halde olması söz dizimi hatasıdır. parantez kapatılmadığı için hata verir.
+    
+
+
+#çalışma zamanı hatası (runtime error) : programın çalışması sırasında oluşan hatalardır. Örneğin, bir değişkenin tanımlanmadan kullanılması, bir dosyanın bulunamaması gibi durumlar çalışma zamanı hatasıdır.
+
+#sayi=int("merhaba")
+
+
+#mantıksal hata (logical error) : programın çalışması sırasında oluşan hatalardır. Örneğin, bir değişkenin yanlış bir değer alması, bir döngünün yanlış bir şekilde çalışması gibi durumlar mantıksal hatadır.
+
+# vize=40
+# final=60
+
+# ortalama=(vize+final)/2
+# print("Ortalama:", ortalama)
+
+#bu kodda formul aslında doğru fakat vize ve final 
+# notlarının ağırlıkları farklı olduğu için ortalama 
+# yanlış hesaplanmıştır. Mantıksal hata oluşmuştur.
+# vize notu 0.4 final notu 0.6 ağırlığında olmalıdır.
+
+
+#4. ististna Exception hataları
+
+# sayi1=10
+
+# sayi2= 0
+
+# print(sayi1/sayi2)
+
+
+#hata türleri tablosu
+
+# 1) syntaxError (söz dizimi hatası) : programın yazım 
+# kurallarına uymaması durumunda oluşur. Örneğin, parantezlerin 
+# eksik olması, iki nokta üst üste (:) unutulması gibi durumlar 
+# söz dizimi hatasıdır.
+
+
+
+# 2) valueError (değer hatası) : bir fonksiyona yanlış bir değer
+#  verilmesi durumunda oluşur. Örneğin, bir sayıyı string olarak 
+# vermek gibi durumlar değer hatasıdır.
+
+
+# 3)TypeError (tip hatası) : bir fonksiyona yanlış bir tip 
+# verilmesi durumunda oluşur. Örneğin, bir sayıyı string olarak
+#  vermek gibi durumlar tip hatasıdır.
+
+
+# 4)NameError (isim hatası) : bir değişkenin tanımlanmadan 
+# kullanılması durumunda oluşur. Örneğin, bir değişkenin 
+# tanımlanmadan kullanılması gibi durumlar isim hatasıdır.
+
+
+# 5)zeroDivisionError (sıfıra bölme hatası) : bir sayının sıfıra 
+# bölünmesi durumunda oluşur. Örneğin, bir sayıyı sıfıra bölmek 
+# gibi durumlar sıfıra bölme hatasıdır.
