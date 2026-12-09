@@ -280,14 +280,87 @@ haftanın konusu değişken ve sabit tanımlama
 
 #boya göre yorum  yapana prgram
 
-boy=int(input("Boyunuzu cm olarak giriniz"))
+# boy=int(input("Boyunuzu cm olarak giriniz"))
 
-if boy<160:
-    print("Boyunuz minyon")
-elif boy<180:
-    print("Boyunuz normal")
-elif boy<200:
-    print("Boyunuz uzunm")
-else:
-    print("Boyunuz çok uzun")
+# if boy<160:
+#     print("Boyunuz minyon")
+# elif boy<180:
+#     print("Boyunuz normal")
+# elif boy<200:
+#     print("Boyunuz uzunm")
+# else:
+#     print("Boyunuz çok uzun")
+
+
+
+#  Hata Türleri
+
+# 1-SytanxError: Yazım hatalarıdır. 
+# Örn: print("Hello World"  # parantez kapatılmadığı için hata 
+# verir
+
+# print("Hello World"
+
+
+# 2-Runtime Error (çalışma zamanı hataları) - 
+# programın çalışması sırasında oluşan hatalardı.r 
+# Örneğin bir değişkenin tanımlanmadan kullanılması, bir dosyanın
+# bulunamamasıgibi durumlar çalışna zAMANI hatasıdır.
+
+
+# sayi=int("Merhaba")
+
+
+#MAntısal Hatalar (Logic Errors):
+
+# programın çalışması sırasında oluşan hatalarıdır.
+#  Örneğin, bir değişkenin yanlış değer alması, bir döngünün yanlış
+# bir şekilde çalışması gibi durumlar mantıksal hatalardır..
+
+
+# vize= 5
+# final =90
+
+# ortalama= (vize+final)/2
+
+# print("ortalama: ", ortalama)
+
+
+#hatasız versiyon
+
+# dogruOrtalama=(vize * 0.4) +(final * 0.6)
+
+# print("Doğru ortalama : ",dogruOrtalama)
+
+
+
+# ZeroDivisionError: Bir sayının sıfıra bölünmesi durumunda 
+# oluşan hatadır.
+
+
+sayi1= 10
+sayi2=0
+
+print(sayi1/sayi2)
+
+
+#1) syntax error(söz dizimi hatası): programın yazım kurallarına
+#uymaması durumunda oluşur. örneğin parantezlerin eksik 
+# olması, iki nokta üst üste (:) unutulması gibi durumlarda olur.
+
+
+#2) Value Error( değer hatası):bir fonksiyona yanlış bir değer
+#  verilmesi durumunda oluşur. Örneğin bir sayıı string olarak
+#vermek gibi durumlar değer hatasıdır.
+
+#Type Error( tip hatası): bir fonksiyona yanlış bir tip verilmesi
+#  durumunda oluşur. Örneğin bir sayıyı string olrak vermek gibi
+#durumlardır.
+
+#4)NameError (isim hatası): Birdğeişkenin tanımlamadan kullanılması
+#  durumunda oluşur.
+
+
+#5)ZeroDivisionError (sıfıra bölme hatası): Bir sayının sıfıra
+#  bölünmesi durumunda oluşur . Bir sayı sıfıra bölünemez.
 
