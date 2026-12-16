@@ -338,10 +338,10 @@ haftanın konusu değişken ve sabit tanımlama
 # oluşan hatadır.
 
 
-sayi1= 10
-sayi2=0
+# sayi1= 10
+# sayi2=0
 
-print(sayi1/sayi2)
+# print(sayi1/sayi2)
 
 
 #1) syntax error(söz dizimi hatası): programın yazım kurallarına
@@ -364,3 +364,61 @@ print(sayi1/sayi2)
 #5)ZeroDivisionError (sıfıra bölme hatası): Bir sayının sıfıra
 #  bölünmesi durumunda oluşur . Bir sayı sıfıra bölünemez.
 
+
+#koşullu ifadeler (if-elif-else)
+
+#sifre kontrolü
+
+# sifre = input("Lütfen şifreyi giriniz: ") 
+
+# if sifre == "abcd" or sifre=="ABCD":
+#     print("Girilen şifre doğrudur. Giriş yapılıyor.")
+# else:
+#     print("Şifre yanlıştır")
+
+
+#BASKENT VE ÜLKE EŞLEŞTİRME KONTORLÜ
+
+# baskent=input("Lütfen bir başkent şehri giriniz: ")
+# ulke=input("Lütfen bir ulke  giriniz: ")
+
+
+# if(baskent=="Ankara" and ulke=="Türkiye"):
+#     print("veriler doğrı")
+# else:
+#     print("veriler yanlıştır.")
+
+
+# sayi tahmini
+
+# sayi=int(input("Bir sayı giriniz: "))
+
+# if sayi==4:
+#     print("Sayı doğru tahmin edildi")
+# else:
+#     print("SAyı yanlış tahmin edildi")
+
+
+
+#sınav notu ve ortalama hesabı
+
+sinav1= float(input("1.sınav notunu giriniz: "))
+sinav2= float(input("2.sınav notunu giriniz: "))
+sinav3= float(input("3.sınav notunu giriniz: "))
+
+ortalama= (sinav1+sinav2+sinav3)/3
+
+
+print("Sınavlarının ortalaması = ",ortalama)
+
+
+if(0<ortalama<50):
+    sonuc="sonuc rezalet"
+elif(50<=ortalama<70):
+    sonuc="ortalama"
+elif(70<=ortalama<84):
+    sonuc="Sonuc iyi"
+else:
+    sonuc="Sonuc mükemmel"
+
+print(sonuc)

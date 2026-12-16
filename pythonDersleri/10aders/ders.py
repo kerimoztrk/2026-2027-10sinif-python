@@ -376,3 +376,43 @@ ogrenci adi ="ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
 # 5)zeroDivisionError (sıfıra bölme hatası) : bir sayının sıfıra 
 # bölünmesi durumunda oluşur. Örneğin, bir sayıyı sıfıra bölmek 
 # gibi durumlar sıfıra bölme hatasıdır.
+
+
+#Koşullu ifadeler (if /  Else )
+
+
+#sifre kontrolu
+
+# sifre=input("lütfen şifreyi giriniz: ")
+
+# if sifre == "abcd" or sifre =="ABCD":
+#     print("Girilen şifre doğrudur.Giriş yapılıyuorr" )
+# else:
+#     print("şifre  yanlıştır.")
+
+
+#başkent ve ülke tahmini ( Türkiye için)
+
+# baskent=input("Bir şehir giriniz: ")
+
+# ulke= input("Ulke giriniz: ")
+
+
+# if baskent =="Ankara" and ulke=="Türkiye":
+#     print("Doğru cevap")
+
+# else:print("Yanlıştır.")
+
+
+#SAYİ TAHMİN Kodu
+
+sayi= int(input("Bir sayı giriniz: "))
+
+
+if sayi == 7:
+    print("emirhanın tuttugu sayıyı doğru tahmin ettin")
+elif sayi==9:
+    print("ibrahimin tuttgu sayıyı dpru tahmin ettin")
+
+else:
+    print("Yanlış tahmin ettin")
