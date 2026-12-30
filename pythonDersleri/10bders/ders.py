@@ -402,23 +402,104 @@ haftanın konusu değişken ve sabit tanımlama
 
 #sınav notu ve ortalama hesabı
 
-sinav1= float(input("1.sınav notunu giriniz: "))
-sinav2= float(input("2.sınav notunu giriniz: "))
-sinav3= float(input("3.sınav notunu giriniz: "))
+# sinav1= float(input("1.sınav notunu giriniz: "))
+# sinav2= float(input("2.sınav notunu giriniz: "))
+# sinav3= float(input("3.sınav notunu giriniz: "))
 
-ortalama= (sinav1+sinav2+sinav3)/3
-
-
-print("Sınavlarının ortalaması = ",ortalama)
+# ortalama= (sinav1+sinav2+sinav3)/3
 
 
-if(0<ortalama<50):
-    sonuc="sonuc rezalet"
-elif(50<=ortalama<70):
-    sonuc="ortalama"
-elif(70<=ortalama<84):
-    sonuc="Sonuc iyi"
-else:
-    sonuc="Sonuc mükemmel"
+# print("Sınavlarının ortalaması = ",ortalama)
 
-print(sonuc)
+
+# if(0<ortalama<50):
+#     sonuc="sonuc rezalet"
+# elif(50<=ortalama<70):
+#     sonuc="ortalama"
+# elif(70<=ortalama<84):
+#     sonuc="Sonuc iyi"
+# else:
+#     sonuc="Sonuc mükemmel"
+
+# print(sonuc)
+
+#koşullu ifadeler örnekleri 
+
+#restoran Menü secimi
+
+
+# print("10 A Eğitim Restoranı")
+# print()
+# print("-----------------------------")
+# print("1- Ana Yemek")
+# print("2- Çorbalar")
+# print("3- Tatlılar")
+# print("4- Pizzalar")
+# print("5- İçecekler")
+# print("-----------------------------")
+# print()
+
+
+# menuSecim=input("Lütfen detayını görüntülemek istediğiniz menü numarasını giriniz: ")
+
+
+# if menuSecim=="1":
+#     print("\n -------------- Ana Yemekler --------------")
+#     print("1- Köri Soslu Tavuk")
+#     print("2- Tavuklu Pilav")
+#     print("3- Kuru Fasulye pilav")
+#     print("4- Fırında Somon")
+#     print("5- Mantı")
+#     print("6- Kremalı Makarna")
+
+# elif menuSecim=="2":
+#     print("1- Mercimek Çorbası")
+#     print("2- Ezogelin Çorbası")
+#     print("3- Kelle Paça Çorbası")
+#     print("4- Yoğurt Çorbası")
+#     print("5- İşkemce Çorbası")
+
+# elif menuSecim=="3":
+#     print("1- Baklava")
+#     print("2- Şekerpare")
+#     print("3- Künefe")
+#     print("4- Tavuk Göğsu")
+#     print("5- Kazandibi")
+
+# elif menuSecim=="4":
+#     print("1- Karışık Pizza")
+#     print("2- Mozeralle Peynirli Pizza")
+#     print("3- Ananaslı Pizza")
+#     print("4- Çikolatalı Pizza")
+#     print("5- Bol Sucuklu Kavurmalı Peynirli Pizza (Super Mix)")
+
+# elif menuSecim=="5":
+
+#     print("1- Ayran")
+#     print("2- Kola")
+#     print("3- Fanta")
+#     print("4- İceTea")
+#     print("5- Su")
+#     print("6- Çay")
+#     print("7- Şalgam")
+
+# else:
+#     print("geçersiz giriş")
+
+#iki ürün fiyar karşılaştırma orneği
+
+urun1=float(input("1. ürünün fiyatını giriniz: "))
+
+urun2=float(input("2. ürünün fiyatını giriniz: "))
+
+
+toplam=urun1+urun2
+
+odenecekTutar= toplam
+
+
+if toplam>=1000:
+    indirim=urun2*25/100
+    odenecekTutar -= indirim
+
+print("Ödemeniz Gereken Ücret=",odenecekTutar," TL")

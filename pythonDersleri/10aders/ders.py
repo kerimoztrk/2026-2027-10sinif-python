@@ -406,13 +406,113 @@ ogrenci adi ="ali" şeklinde bir ifade hatalı değişken isimlendirmesidir.
 
 #SAYİ TAHMİN Kodu
 
-sayi= int(input("Bir sayı giriniz: "))
+# sayi= int(input("Bir sayı giriniz: "))
 
 
-if sayi == 7:
-    print("emirhanın tuttugu sayıyı doğru tahmin ettin")
-elif sayi==9:
-    print("ibrahimin tuttgu sayıyı dpru tahmin ettin")
+# if sayi == 7:
+#     print("emirhanın tuttugu sayıyı doğru tahmin ettin")
+# elif sayi==9:
+#     print("ibrahimin tuttgu sayıyı dpru tahmin ettin")
 
-else:
-    print("Yanlış tahmin ettin")
+# else:
+#     print("Yanlış tahmin ettin")
+
+
+
+#sınav notları ve ortalama hesaplamaa
+
+# sinav1= float(input("1.sınav notunu giriniz: "))
+# sinav2= float(input("2.sınav notunu giriniz: "))
+# sinav3= float(input("3.sınav notunu giriniz: "))
+
+# ortalama= (sinav1+sinav2+sinav3)/3
+
+# print("Sınavların ortalamaları:  ", ortalama)
+
+# print(" ")
+
+# if 0<ortalama<50:
+#     sonuc="Sonuç Rezalet"
+# elif 50<= ortalama <70:
+#     sonuc="Sonuç Ortalama"
+# elif 70<= ortalama<=84:
+#     sonuc="Sonuc iyi"
+# else:
+#     sonuc="Sonuc Mükkemmel"
+
+# print(sonuc)
+
+
+#koşullu ifadeler
+#restoran menü seçimi
+
+
+
+# print("10 a Eğitim Restoranı")
+# print()
+# print("-----------------------")
+# print("1- Ana Yemek")
+# print("2- Çorbalar")
+# print("3- Tatlılar")
+# print("4- Pizzalar")
+# print("5- İçecekler")
+# print("-----------------------")
+# print()
+
+# menuSecim=input("Lütfen Detayını Görmek istediğiniz Menü Numarasını Giriniz")
+
+
+# if menuSecim == "1":
+#     print("\n------------- Ana Yemekler -------------")
+#     print("1- Köri Soslu Tavuk")
+#     print("2- Tavuk Pilav")
+#     print("3- Fasulye Pilav")
+#     print("4- Fırında Somon")
+#     print("5- Patlıcan Musakka")
+
+# elif menuSecim =="2":
+#     print("1- Mercimek Çorbası")
+#     print("2- Ezogelin Çorbası")
+#     print("3- İşkembe Çorbası")
+#     print("4- Şehriye Çorbası")
+#     print("5- Yoğurt Çorbası")
+
+# elif menuSecim =="3":
+#         print("1- Baklava")
+#         print("2- Şekerpare")
+#         print("3- Sütlac")
+#         print("4- Kazandibi")
+#         print("5- Tavuk Göğsu ")
+
+
+# elif menuSecim =="4":
+#         print("1- Margarita")
+#         print("2- Karışık")
+#         print("3- Sucuklu")
+#         print("4- Tavuklu ")
+#         print("5- Ananaslı ")
+
+# elif menuSecim =="5":
+#         print("1- Kola Zero")
+#         print("2- Ayran")
+#         print("3- Fanta")
+#         print("4- Sprite")
+#         print("5- Su ")
+#         print("6 Redbull")
+
+
+#iki ürün fiyat hesaplama
+
+
+urun1= float(input("1.ürünün fiyatını giriniz:"))
+urun2= float(input("2.urun fiyatını giriniz: "))
+
+toplam=urun1+urun2
+
+odenecekTutar=toplam
+
+if toplam>=200:
+    indirim=urun2*25/100
+    odenecekTutar -=indirim
+
+print("Ödemeniz gereken ücret =",odenecekTutar," TL")
